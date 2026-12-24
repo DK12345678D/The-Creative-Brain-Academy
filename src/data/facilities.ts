@@ -17,9 +17,6 @@ export interface FacilityItem {
   heroImage: string;
 }
 
-const G = "https://cbaschool.in/data-content/simptionerp.com/cbarajsamand/gallery";
-const W = "https://cbaschool.in/data-content/simptionerp.com/cbarajsamand/website_management";
-
 export const FACILITIES: FacilityItem[] = [
   {
     slug: "well-equipped-labs",
@@ -47,12 +44,12 @@ export const FACILITIES: FacilityItem[] = [
       },
     ],
     highlights: ["Physics Lab", "Chemistry Lab", "Biology Lab", "Computer Lab", "Smart Boards & Safety"],
-    heroImage: `${G}/52707617_-19_07-56-16-564.jpg`,
+    heroImage: "/images/gallery/52707617_-19_07-56-16-564.jpg",
     images: [
-      `${G}/52707617_-19_07-56-16-564.jpg`,
-      `${G}/42388852_0_at_5.48.04_PM.jpeg`,
-      `${G}/92877792__8.56.17_AM_(3).jpeg`,
-      `${G}/15186748_2_at_9.20.52_AM.jpeg`,
+      "/images/gallery/52707617_-19_07-56-16-564.jpg",
+      "/images/gallery/42388852_0_at_5.48.04_PM.jpeg",
+      "/images/gallery/92877792__8.56.17_AM__3_.jpeg",
+      "/images/gallery/15186748_2_at_9.20.52_AM.jpeg",
     ],
   },
   {
@@ -71,14 +68,14 @@ export const FACILITIES: FacilityItem[] = [
       "Special Sports Facilities For Class HKG to 5",
       "Tie Up With Sports Gurukul, Mumbai",
     ],
-    heroImage: `${G}/15977727_10.53.06_AM_(1).jpeg`,
+    heroImage: "/images/gallery/15977727_10.53.06_AM__1_.jpeg",
     images: [
-      `${G}/15977727_10.53.06_AM_(1).jpeg`,
-      `${G}/66360190_-20230712-WA0002.jpg`,
-      `${G}/16295684__9.28.58_AM_(2).jpeg`,
-      `${G}/4572404_-20230805-WA0000.jpg`,
-      `${G}/99231511_11.31.27_PM_(5).jpeg`,
-      `${G}/88123432_3_at_8.19.52_AM.jpeg`,
+      "/images/gallery/15977727_10.53.06_AM__1_.jpeg",
+      "/images/gallery/66360190_-20230712-WA0002.jpg",
+      "/images/gallery/16295684__9.28.58_AM__2_.jpeg",
+      "/images/gallery/4572404_-20230805-WA0000.jpg",
+      "/images/gallery/99231511_11.31.27_PM__5_.jpeg",
+      "/images/gallery/88123432_3_at_8.19.52_AM.jpeg",
     ],
   },
   {
@@ -134,14 +131,14 @@ export const FACILITIES: FacilityItem[] = [
         body: "Spread over an area of 7 acres, the playground is fully equipped to conduct various outdoor sports activities like Basket Ball, Volleyball, Skating Rink, Cricket, Hand Ball, Throw Ball, Tennis, Swimming etc. Emphasis on regular exercise and physical fitness is built into the programme and all games are supervised by masters. P.T. or yoga under qualified instructors is compulsory in the early morning. Cricket, Hockey and Football are played in their respective seasons and are compulsory in the early morning. In addition, the school offers a choice of tennis, basketball, volleyball, swimming, badminton and taekwondo as well.",
       },
     ],
-    heroImage: `${W}/55220508__at_10.07.22_AM.jpeg`,
+    heroImage: "/images/notices/55220508__at_10.07.22_AM.jpeg",
     images: [
-      `${W}/55220508__at_10.07.22_AM.jpeg`,
-      `${G}/25432821_07_(1).jpg`,
-      `${G}/66360190_-20230712-WA0002.jpg`,
-      `${G}/15977727_10.53.06_AM_(1).jpeg`,
-      `${G}/99231511_11.31.27_PM_(5).jpeg`,
-      `${G}/43418827_16-0203.jpg`,
+      "/images/notices/55220508__at_10.07.22_AM.jpeg",
+      "/images/gallery/25432821_07__1_.jpg",
+      "/images/gallery/66360190_-20230712-WA0002.jpg",
+      "/images/gallery/15977727_10.53.06_AM__1_.jpeg",
+      "/images/gallery/99231511_11.31.27_PM__5_.jpeg",
+      "/images/gallery/43418827_16-0203.jpg",
     ],
   },
   {
@@ -160,12 +157,12 @@ export const FACILITIES: FacilityItem[] = [
       "Spot lights, LED Par Lights & Moving heads",
       "JBL & Yamaha Digital Sound Technology",
     ],
-    heroImage: `${G}/41159614_at_13.46.08_(1).jpeg`,
+    heroImage: "/images/gallery/41159614_at_13.46.08__1_.jpeg",
     images: [
-      `${G}/41159614_at_13.46.08_(1).jpeg`,
-      `${G}/72039011_-20250214-WA0007.jpg`,
-      `${G}/12139479_9_at_8.00.18_AM.jpeg`,
-      `${G}/29019557__at_10.10.56_AM.jpeg`,
+      "/images/gallery/41159614_at_13.46.08__1_.jpeg",
+      "/images/gallery/72039011_-20250214-WA0007.jpg",
+      "/images/gallery/12139479_9_at_8.00.18_AM.jpeg",
+      "/images/gallery/29019557__at_10.10.56_AM.jpeg",
     ],
   },
   {
@@ -186,11 +183,11 @@ export const FACILITIES: FacilityItem[] = [
       "A library explains democracy in its truest sense where children, irrespective of their constraints and backgrounds are able to free dive into the depths of knowledge.",
       "A library also has a disciplinary function. It helps in developing a sense of discipline among the students as they are required to sit in quietude while carrying out their study or research.",
     ],
-    heroImage: `${G}/71289800_-17_09-55-31-181.jpg`,
+    heroImage: "/images/gallery/71289800_-17_09-55-31-181.jpg",
     images: [
-      `${G}/71289800_-17_09-55-31-181.jpg`,
-      `${G}/42388852_0_at_5.48.04_PM.jpeg`,
-      `${G}/96549344_act_18.jpeg`,
+      "/images/gallery/71289800_-17_09-55-31-181.jpg",
+      "/images/gallery/42388852_0_at_5.48.04_PM.jpeg",
+      "/images/gallery/96549344_act_18.jpeg",
     ],
   },
   {
@@ -209,10 +206,10 @@ export const FACILITIES: FacilityItem[] = [
       "Software available: Paintbrush, Microsoft Word, Power Point, Microsoft Excel, Visual Basic, C++, Java, My SQL, MS-Access.",
       "CDs on different subjects are used to make the learning process more effective and enjoyable.",
     ],
-    heroImage: `${G}/35290504_7834747_1.jpeg`,
+    heroImage: "/images/gallery/35290504_7834747_1.jpeg",
     images: [
-      `${G}/35290504_7834747_1.jpeg`,
-      `${G}/52707617_-19_07-56-16-564.jpg`,
+      "/images/gallery/35290504_7834747_1.jpeg",
+      "/images/gallery/52707617_-19_07-56-16-564.jpg",
     ],
   },
   {
@@ -234,13 +231,13 @@ export const FACILITIES: FacilityItem[] = [
       "Brainstorming activities such as puzzles develop problem-solving skills in children as they stretch their thinking and push their boundaries.",
       "Allowing kids to take part in activities of their interest improves their concentration levels significantly.",
     ],
-    heroImage: `${G}/45274042__and_cartoon-_1.jpeg`,
+    heroImage: "/images/gallery/45274042__and_cartoon-_1.jpeg",
     images: [
-      `${G}/45274042__and_cartoon-_1.jpeg`,
-      `${G}/3261275_7_at_7.54.25_AM.jpeg`,
-      `${G}/84100863_0_at_2.05.57_PM.jpeg`,
-      `${G}/29019557__at_10.10.56_AM.jpeg`,
-      `${G}/8823207_5216_FD-21-22_3.jpeg`,
+      "/images/gallery/45274042__and_cartoon-_1.jpeg",
+      "/images/gallery/3261275_7_at_7.54.25_AM.jpeg",
+      "/images/gallery/84100863_0_at_2.05.57_PM.jpeg",
+      "/images/gallery/29019557__at_10.10.56_AM.jpeg",
+      "/images/gallery/8823207_5216_FD-21-22_3.jpeg",
     ],
   },
   {
@@ -258,11 +255,11 @@ export const FACILITIES: FacilityItem[] = [
       "Parental guidance & harmonious school environment",
       "Science-backed career planning for senior school students",
     ],
-    heroImage: `${G}/42675786_t_13.38.31_(10).jpeg`,
+    heroImage: "/images/gallery/42675786_t_13.38.31__10_.jpeg",
     images: [
-      `${G}/42675786_t_13.38.31_(10).jpeg`,
-      `${G}/42388852_0_at_5.48.04_PM.jpeg`,
-      `${G}/38188731__20220424_083334.jpg`,
+      "/images/gallery/42675786_t_13.38.31__10_.jpeg",
+      "/images/gallery/42388852_0_at_5.48.04_PM.jpeg",
+      "/images/gallery/38188731__20220424_083334.jpg",
     ],
   },
   {
@@ -281,10 +278,10 @@ export const FACILITIES: FacilityItem[] = [
       "Uninterrupted power supply & high-speed internet",
       "3D interactive multimedia curriculum modules",
     ],
-    heroImage: `${G}/92877792__8.56.17_AM_(3).jpeg`,
+    heroImage: "/images/gallery/92877792__8.56.17_AM__3_.jpeg",
     images: [
-      `${G}/92877792__8.56.17_AM_(3).jpeg`,
-      `${G}/42388852_0_at_5.48.04_PM.jpeg`,
+      "/images/gallery/92877792__8.56.17_AM__3_.jpeg",
+      "/images/gallery/42388852_0_at_5.48.04_PM.jpeg",
     ],
   },
   {
@@ -304,8 +301,8 @@ export const FACILITIES: FacilityItem[] = [
       "Download Assignments, Syllabus & Holiday Homework",
       "Mobile App & Website access for parents",
     ],
-    heroImage: `${G}/67525739_rents_activity6.jpeg`,
-    images: [`${G}/67525739_rents_activity6.jpeg`],
+    heroImage: "/images/gallery/67525739_rents_activity6.jpeg",
+    images: ["/images/gallery/67525739_rents_activity6.jpeg"],
   },
   {
     slug: "wifi-campus",
@@ -321,8 +318,8 @@ export const FACILITIES: FacilityItem[] = [
       "Supports digital content & e-learning",
       "Networked academic & administrative blocks",
     ],
-    heroImage: `${G}/25432821_07_(1).jpg`,
-    images: [`${G}/25432821_07_(1).jpg`, `${W}/55220508__at_10.07.22_AM.jpeg`],
+    heroImage: "/images/gallery/25432821_07__1_.jpg",
+    images: ["/images/gallery/25432821_07__1_.jpg", "/images/notices/55220508__at_10.07.22_AM.jpeg"],
   },
   {
     slug: "cctv-surveillance",
@@ -339,8 +336,8 @@ export const FACILITIES: FacilityItem[] = [
       "All school buses monitored by top management",
       "Trained security personnel on campus & buses",
     ],
-    heroImage: `${G}/70735596_-19_at_07.44.21.jpeg`,
-    images: [`${G}/70735596_-19_at_07.44.21.jpeg`, `${G}/25432821_07_(1).jpg`],
+    heroImage: "/images/gallery/70735596_-19_at_07.44.21.jpeg",
+    images: ["/images/gallery/70735596_-19_at_07.44.21.jpeg", "/images/gallery/25432821_07__1_.jpg"],
   },
   {
     slug: "conveyance",
@@ -358,8 +355,8 @@ export const FACILITIES: FacilityItem[] = [
       "Police Verified Staff",
       "24x7 Accidental Insurance",
     ],
-    heroImage: `${G}/76688338__at_12.34.31_PM.jpeg`,
-    images: [`${G}/76688338__at_12.34.31_PM.jpeg`, `${W}/55220508__at_10.07.22_AM.jpeg`],
+    heroImage: "/images/gallery/76688338__at_12.34.31_PM.jpeg",
+    images: ["/images/gallery/76688338__at_12.34.31_PM.jpeg", "/images/notices/55220508__at_10.07.22_AM.jpeg"],
   },
 ];
 
