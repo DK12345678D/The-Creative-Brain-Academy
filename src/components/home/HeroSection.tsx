@@ -12,18 +12,14 @@ const STATS = [
 export function HeroSection() {
   return (
     <section className="relative bg-navy-deep text-white overflow-hidden">
-      {/* Background Video with Campus Poster */}
+      {/* Background Campus Image */}
       <div className="absolute inset-0">
-        <video
-          autoPlay
-          muted
-          loop
-          playsInline
-          poster={SITE_INFO.campusPoster}
-          className="w-full h-full object-cover opacity-55 scale-[1.01]"
-        >
-          <source src={SITE_INFO.heroVideo} type="video/mp4" />
-        </video>
+        <img
+          src={SITE_INFO.campusPoster}
+          alt={SITE_INFO.name}
+          className="w-full h-full object-cover opacity-55 scale-[1.02]"
+          referrerPolicy="no-referrer"
+        />
         <div className="absolute inset-0 bg-gradient-to-b from-navy-deep/80 via-navy-deep/65 to-navy-deep/95" />
         <div className="absolute inset-0 bg-gradient-to-r from-navy-deep/90 via-navy-deep/45 to-transparent" />
       </div>

@@ -38,6 +38,7 @@ export function FacultyMarquee() {
                   alt={teacher.name}
                   className="w-full h-full object-cover object-top"
                   loading="lazy"
+                  referrerPolicy="no-referrer"
                 />
               </div>
               <h3 className="font-serif text-base font-semibold text-navy leading-snug">

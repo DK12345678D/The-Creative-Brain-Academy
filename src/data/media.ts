@@ -301,13 +301,13 @@ export const PHOTO_ALBUMS: PhotoAlbum[] = [
   },
   {
     "id": "album-40",
-    "title": "Mother\\'s Day Activities",
+    "title": "Mother's Day Activities",
     "cover": "https://cbaschool.in/data-content/simptionerp.com/cbarajsamand/gallery/12798817_7_at_3.16.02_PM.jpeg",
     "sourceUrl": "https://thecba.in/album_images.php?id=Mother%5C"
   },
   {
     "id": "album-41",
-    "title": "Movie Show - &quot;GANDHI&quot;",
+    "title": "Movie Show - \"GANDHI\"",
     "cover": "https://cbaschool.in/data-content/simptionerp.com/cbarajsamand/gallery/12139479_9_at_8.00.18_AM.jpeg",
     "sourceUrl": "https://thecba.in/album_images.php?id=Movie%20Show%20-%20%26quot%3BGANDHI%26quot%3B"
   },

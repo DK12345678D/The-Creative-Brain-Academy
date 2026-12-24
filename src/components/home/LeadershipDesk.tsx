@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowUpRight, Quote } from "lucide-react";
 import { LEADERSHIP } from "@/data/site";
+import { SmartAvatar } from "@/components/SmartAvatar";
 
 export function LeadershipDesk() {
   const leaders = [
@@ -36,11 +37,11 @@ export function LeadershipDesk() {
             >
               {/* Portrait */}
               <div className="sm:w-2/5 relative bg-navy shrink-0 min-h-[280px] sm:min-h-full overflow-hidden">
-                <img
+                <SmartAvatar
                   src={leader.image}
-                  alt={`${leader.name} — ${leader.role}`}
+                  name={leader.name}
                   className="w-full h-full object-cover object-top"
-                  loading="lazy"
+                  fallbackClassName="w-full h-full min-h-[280px] text-5xl font-serif font-semibold"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-navy-deep/80 via-transparent to-transparent sm:hidden" />
                 <div className="absolute bottom-4 left-4 right-4 sm:hidden text-white">

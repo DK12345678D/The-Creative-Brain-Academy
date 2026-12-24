@@ -42,6 +42,7 @@ export function FacilitiesExplorer() {
                   alt={item.title}
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   loading="lazy"
+                  referrerPolicy="no-referrer"
                 />
                 <span className="absolute top-4 left-4 rounded-full bg-navy-deep/85 backdrop-blur-sm text-gold-light px-3 py-1 text-[11px] font-semibold">
                   {item.category}

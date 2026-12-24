@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useMemo } from "react";
-import { Search, ExternalLink, Expand } from "lucide-react";
+import { Search, Expand } from "lucide-react";
 import { PageHero } from "@/components/PageHero";
 import { Lightbox } from "@/components/Lightbox";
 import { PHOTO_ALBUMS } from "@/data/media";
@@ -51,42 +51,35 @@ export default function PhotoGalleryPage() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {filtered.map((album, idx) => (
-              <article
+              <button
                 key={album.id}
-                className="group rounded-2xl overflow-hidden bg-white border border-sand hover:border-gold shadow-sm hover:shadow-xl hover:shadow-navy/8 transition-all flex flex-col"
+                type="button"
+                onClick={() => setLightboxIdx(idx)}
+                className="group rounded-2xl overflow-hidden bg-white border border-sand hover:border-gold shadow-sm hover:shadow-xl hover:shadow-navy/8 transition-all flex flex-col text-left"
               >
-                <button
-                  type="button"
-                  onClick={() => setLightboxIdx(idx)}
-                  className="relative h-60 w-full overflow-hidden bg-cream text-left"
-                >
+                <div className="relative h-60 w-full overflow-hidden bg-cream">
                   <img
                     src={album.cover}
                     alt={album.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     loading="lazy"
+                    referrerPolicy="no-referrer"
                   />
                   <div className="absolute inset-0 bg-navy-deep/0 group-hover:bg-navy-deep/30 transition-colors flex items-center justify-center">
                     <span className="w-11 h-11 rounded-full bg-white/95 text-navy flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity shadow-lg">
                       <Expand className="w-4 h-4" />
                     </span>
                   </div>
-                </button>
-                <div className="p-4 flex-1 flex flex-col justify-between gap-3">
+                </div>
+                <div className="p-4 flex-1 flex items-center justify-between gap-3 w-full">
                   <h2 className="font-serif text-lg font-semibold text-navy leading-snug">
                     {album.title}
                   </h2>
-                  <a
-                    href={album.sourceUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-teal hover:text-gold transition-colors self-start"
-                  >
-                    <span>Open Full Album</span>
-                    <ExternalLink className="w-3.5 h-3.5" />
-                  </a>
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-teal shrink-0">
+                    View
+                  </span>
                 </div>
-              </article>
+              </button>
             ))}
           </div>
 

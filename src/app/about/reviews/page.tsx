@@ -5,6 +5,7 @@ import { Star, CheckCircle2, Quote, Send } from "lucide-react";
 import { PageHero } from "@/components/PageHero";
 import { ALUMNI } from "@/data/alumni";
 import { PARENT_REVIEWS } from "@/data/liveContent";
+import { SmartAvatar } from "@/components/SmartAvatar";
 
 interface ReviewItem {
   name: string;
@@ -185,12 +186,13 @@ export default function ReviewsPage() {
                   &ldquo;{member.quote}&rdquo;
                 </p>
                 <div className="mt-5 flex items-center gap-3">
-                  <img
-                    src={member.image}
-                    alt={member.name}
-                    className="w-11 h-11 rounded-full object-cover object-top border border-sand"
-                    loading="lazy"
-                  />
+                  <div className="w-11 h-11 rounded-full overflow-hidden border border-sand shrink-0">
+                    <SmartAvatar
+                      src={member.image}
+                      name={member.name}
+                      fallbackClassName="w-full h-full text-sm font-serif font-semibold"
+                    />
+                  </div>
                   <div>
                     <p className="text-sm font-bold text-navy">{member.name}</p>
                     <p className="text-xs text-muted">

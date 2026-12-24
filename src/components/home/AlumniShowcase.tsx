@@ -4,6 +4,7 @@ import { useState, useMemo } from "react";
 import Link from "next/link";
 import { ArrowUpRight, MapPin, Quote } from "lucide-react";
 import { ALUMNI, ALUMNI_CATEGORIES, type AlumniCategory } from "@/data/alumni";
+import { SmartAvatar } from "@/components/SmartAvatar";
 
 export function AlumniShowcase() {
   const [activeCategory, setActiveCategory] = useState<AlumniCategory>("All");
@@ -76,11 +77,10 @@ export function AlumniShowcase() {
               <div>
                 <div className="flex items-center gap-3.5 mb-4">
                   <div className="w-14 h-14 rounded-full overflow-hidden border-2 border-gold/60 bg-navy shrink-0">
-                    <img
+                    <SmartAvatar
                       src={member.image}
-                      alt={member.name}
-                      className="w-full h-full object-cover object-top"
-                      loading="lazy"
+                      name={member.name}
+                      fallbackClassName="w-full h-full text-base font-serif font-semibold"
                     />
                   </div>
                   <div className="min-w-0">

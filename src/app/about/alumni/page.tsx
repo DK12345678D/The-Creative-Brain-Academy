@@ -3,11 +3,10 @@
 import { useState, useMemo } from "react";
 import { Search, MapPin, Quote } from "lucide-react";
 import { PageHero } from "@/components/PageHero";
-import { PhotoGrid } from "@/components/PhotoGrid";
+import { SmartAvatar } from "@/components/SmartAvatar";
 import {
   ALUMNI,
   ALUMNI_CATEGORIES,
-  ALUMNI_LEGACY_SLIDES,
   type AlumniCategory,
 } from "@/data/alumni";
 
@@ -39,7 +38,7 @@ export default function AlumniPage() {
       />
 
       <section className="py-16 sm:py-20 bg-ivory">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-12">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-10">
           {/* Controls */}
           <div className="rounded-2xl bg-white border border-sand p-4 sm:p-5 flex flex-col lg:flex-row lg:items-center justify-between gap-4 shadow-sm">
             <div className="flex flex-wrap gap-2">
@@ -70,12 +69,10 @@ export default function AlumniPage() {
             </div>
           </div>
 
-          {/* Count */}
           <p className="text-sm text-muted">
             Showing <span className="font-bold text-navy">{filtered.length}</span> of {ALUMNI.length} alumni
           </p>
 
-          {/* Grid */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {filtered.map((member) => (
               <article
@@ -84,12 +81,13 @@ export default function AlumniPage() {
               >
                 <div>
                   <div className="flex items-center gap-4 mb-4">
-                    <img
-                      src={member.image}
-                      alt={member.name}
-                      className="w-16 h-16 rounded-full object-cover object-top border-2 border-gold/50 bg-cream shrink-0"
-                      loading="lazy"
-                    />
+                    <div className="w-16 h-16 rounded-full overflow-hidden border-2 border-gold/50 bg-cream shrink-0">
+                      <SmartAvatar
+                        src={member.image}
+                        name={member.name}
+                        fallbackClassName="w-full h-full text-lg font-serif font-semibold"
+                      />
+                    </div>
                     <div className="min-w-0">
                       <h2 className="font-serif text-xl font-semibold text-navy truncate">
                         {member.name}
@@ -119,21 +117,6 @@ export default function AlumniPage() {
                 </div>
               </article>
             ))}
-          </div>
-
-          {/* Legacy Alumni Feature Slides */}
-          <div className="pt-10 border-t border-sand">
-            <h2 className="font-serif text-2xl sm:text-3xl font-semibold text-navy mb-6">
-              Alumni Feature Posters
-            </h2>
-            <PhotoGrid
-              columns={3}
-              aspectClass="aspect-[4/3]"
-              images={ALUMNI_LEGACY_SLIDES.map((src, i) => ({
-                src,
-                caption: `Alumni Highlight Poster ${i + 1}`,
-              }))}
-            />
           </div>
         </div>
       </section>

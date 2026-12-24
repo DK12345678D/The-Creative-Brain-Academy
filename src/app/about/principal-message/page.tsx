@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Quote } from "lucide-react";
 import { PageHero } from "@/components/PageHero";
+import { SmartAvatar } from "@/components/SmartAvatar";
 import { LEADERSHIP } from "@/data/site";
 
 export const metadata: Metadata = {
@@ -24,11 +25,13 @@ export default function PrincipalMessagePage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
             <div className="lg:col-span-4 lg:sticky lg:top-32">
               <div className="rounded-3xl overflow-hidden bg-white border border-sand shadow-sm">
-                <img
-                  src={image}
-                  alt={name}
-                  className="w-full aspect-[4/5] object-cover object-top"
-                />
+                <div className="w-full aspect-[4/5] bg-navy overflow-hidden">
+                  <SmartAvatar
+                    src={image}
+                    name={name}
+                    fallbackClassName="w-full h-full text-6xl font-serif font-semibold"
+                  />
+                </div>
                 <div className="p-6 text-center">
                   <h2 className="font-serif text-2xl font-semibold text-navy">{name}</h2>
                   <p className="text-xs uppercase tracking-[0.18em] text-teal font-bold mt-1">

@@ -148,6 +148,7 @@ export function ResultsClient() {
                   alt={`Class ${item.classLevel} Result ${item.year}`}
                   className="w-full h-full object-cover object-top group-hover:scale-[1.03] transition-transform duration-500"
                   loading="lazy"
+                  referrerPolicy="no-referrer"
                 />
                 <div className="absolute inset-0 bg-navy-deep/0 group-hover:bg-navy-deep/30 transition-colors flex items-center justify-center">
                   <span className="w-12 h-12 rounded-full bg-white/95 text-navy flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity shadow-lg">

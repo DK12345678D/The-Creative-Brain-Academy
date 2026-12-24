@@ -16,10 +16,12 @@ export const SITE_INFO = {
   websiteUrl: "thecreativebrainacademy.com",
   facebook: "https://www.facebook.com/shivharicba/",
   instagram: "https://www.instagram.com/cbaschool/",
-  logo: "https://thecba.in/assets/images/CBA%20logo.png",
-  heroVideo: "https://thecba.in/assets/images/building.mp4",
-  campusPoster: "https://thecba.in/assets/images/cba1.jpg",
-  campusAlt: "https://thecba.in/assets/images/cba-bg3.jpg",
+  logo: "/cba-logo.svg",
+  heroVideo: "",
+  campusPoster:
+    "https://cbaschool.in/data-content/simptionerp.com/cbarajsamand/website_management/55220508__at_10.07.22_AM.jpeg",
+  campusAlt:
+    "https://cbaschool.in/data-content/simptionerp.com/cbarajsamand/gallery/25432821_07_(1).jpg",
   feeStructurePdf:
     "https://cbaschool.in/data-content/simptionerp.com/cbarajsamand/website_management/6854892_est_fees_updated.pdf",
   legacyFeeStructurePdf: "https://thecba.in/fees_structure.pdf",
@@ -128,8 +130,8 @@ export const ABOUT_CONTENT = {
     title: "About Us",
     text: "Our school focuses on individual learning abilities. Here every child is provided with opportunities to achieve academic success and to develop into confident and independent adults ready to face the challenge of this world. Our team of educators completely dedicated to the students helps them, guide them and support them. We provide an exceptionally caring and learning-focused environment for our students. Tiny tots of primary wing play the perfect host when they dress up as community helpers during the Mini Parent Teacher Meeting. Children pay a tribute to all the community helpers whose work makes our day-to-day lives easier.",
     images: [
-      "https://thecba.in/assets/images/cba1.jpg",
-      "https://thecba.in/assets/images/cba-bg3.jpg",
+      "https://cbaschool.in/data-content/simptionerp.com/cbarajsamand/website_management/55220508__at_10.07.22_AM.jpeg",
+      "https://cbaschool.in/data-content/simptionerp.com/cbarajsamand/gallery/25432821_07_(1).jpg",
     ],
   },
   history: {
@@ -140,10 +142,10 @@ export const ABOUT_CONTENT = {
       "CBA is famous for its creative and fruitful methods of teaching and evolving education awareness in Rajsamand District. It is the top school in Rajsamand and Nathdwara region, providing all necessary aids for the overall growth of students.",
     ],
     images: [
-      "https://thecba.in/assets/images/history1.JPG",
-      "https://thecba.in/assets/images/history2.JPG",
-      "https://thecba.in/assets/images/history3.JPG",
-      "https://thecba.in/assets/images/history4.jpg",
+      "https://cbaschool.in/data-content/simptionerp.com/cbarajsamand/gallery/70735596_-19_at_07.44.21.jpeg",
+      "https://cbaschool.in/data-content/simptionerp.com/cbarajsamand/gallery/97788574_8_at_8.06.38_AM.jpeg",
+      "https://cbaschool.in/data-content/simptionerp.com/cbarajsamand/gallery/83409696__8.46.41_AM_(1).jpeg",
+      "https://cbaschool.in/data-content/simptionerp.com/cbarajsamand/gallery/45260616_-20231025-WA0000.jpg",
     ],
   },
   visionMission: {
@@ -153,9 +155,9 @@ export const ABOUT_CONTENT = {
       "We prepare our students to be self-reliant, self-motivated and confident human beings.",
     ],
     images: [
-      "https://thecba.in/assets/images/vm1.JPG",
-      "https://thecba.in/assets/images/vm2.JPG",
-      "https://thecba.in/assets/images/vm3.JPG",
+      "https://cbaschool.in/data-content/simptionerp.com/cbarajsamand/gallery/15186748_2_at_9.20.52_AM.jpeg",
+      "https://cbaschool.in/data-content/simptionerp.com/cbarajsamand/gallery/77522104_-20230910-WA0001.jpg",
+      "https://cbaschool.in/data-content/simptionerp.com/cbarajsamand/gallery/11879821_-30_08-58-12-501.jpg",
     ],
   },
 };
@@ -231,11 +233,11 @@ export const ACADEMICS_CONTENT = {
     ],
     notice: "Admissions Open",
     images: [
-      "https://thecba.in/assets/images/curiculam1.jpg",
-      "https://thecba.in/assets/images/curiculam2.jpg",
-      "https://thecba.in/assets/images/curiculam3.jpg",
-      "https://thecba.in/assets/images/curiculam4.jpg",
-      "https://thecba.in/assets/images/curiculam5.jpg",
+      "https://cbaschool.in/data-content/simptionerp.com/cbarajsamand/gallery/92877792__8.56.17_AM_(3).jpeg",
+      "https://cbaschool.in/data-content/simptionerp.com/cbarajsamand/gallery/96549344_act_18.jpeg",
+      "https://cbaschool.in/data-content/simptionerp.com/cbarajsamand/gallery/35290504_7834747_1.jpeg",
+      "https://cbaschool.in/data-content/simptionerp.com/cbarajsamand/gallery/52707617_-19_07-56-16-564.jpg",
+      "https://cbaschool.in/data-content/simptionerp.com/cbarajsamand/gallery/44425086_-27_07-53-16-370.jpg",
     ],
   },
   suggestionsToParents: {
@@ -267,10 +269,10 @@ export const ACADEMICS_CONTENT = {
     ],
     closing: "LET US JOIN HANDS TO MAKE THE CHILD BRIGHT AND BRILLIANT",
     images: [
-      "https://thecba.in/assets/images/suggestion1.JPG",
-      "https://thecba.in/assets/images/suggestion2.JPG",
-      "https://thecba.in/assets/images/suggestion3.JPG",
-      "https://thecba.in/assets/images/suggestion4.jpg",
+      "https://cbaschool.in/data-content/simptionerp.com/cbarajsamand/gallery/67525739_rents_activity6.jpeg",
+      "https://cbaschool.in/data-content/simptionerp.com/cbarajsamand/gallery/12798817_7_at_3.16.02_PM.jpeg",
+      "https://cbaschool.in/data-content/simptionerp.com/cbarajsamand/gallery/42388852_0_at_5.48.04_PM.jpeg",
+      "https://cbaschool.in/data-content/simptionerp.com/cbarajsamand/gallery/38188731__20220424_083334.jpg",
     ],
   },
 };
